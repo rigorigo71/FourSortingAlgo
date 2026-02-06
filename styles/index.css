@@ -1,0 +1,26 @@
+body{
+    background-color:#b8a8f0;
+}
+h2{
+    font-family:'Inter', sans-serif;
+    color:#231161;
+    background-color:#ede9fb;
+    border-radius: 15px;
+    text-align:center;
+}
+p{
+    font-family:'Inter', sans-serif;
+    text-align: justify;
+}
+pre{
+    font-family:"Source Code Pro", sans-serif;
+    border-radius: 15px;
+    background-color: #ffd966;
+}
+footer{
+    font-weight: 700;
+    background-color:#231161;
+    color:#C99700;
+    text-align:center;
+    border-radius: 15px;
+}
